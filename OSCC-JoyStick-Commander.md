@@ -32,7 +32,15 @@
 
 `commander_enabled`描述了当前这个`commander`模块是否启用。基本就是`init`之后启用，`close`之后停用。
 
-`control_enabled`描述了是否开始进行控制。`commander`模块可以`disable control`，通过调用`commander_disable_controls`；也可以`enable control`，通过调用`commander_enable_controls`。
+`control_enabled`描述了是否开始进行控制。如果为`false`，那么操作也是无效的。手柄操作无效这种场景主要发生在，当司机操作方向盘的时候。即，当发生了`Operator override`（[链接](https://github.com/PolySync/oscc/wiki/Firmware-Steering#faults)）。
+
+控制它的函数：
+
+|函数名||
+|--|--|
+|`commander_disable_controls`||
+|`commander_enable_controls`||
+
 
 
 
