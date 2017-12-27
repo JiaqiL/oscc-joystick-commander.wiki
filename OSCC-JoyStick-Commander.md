@@ -28,6 +28,10 @@
 
 # 逻辑主干
 
+在main的主循环里，不断地调用函数`check_for_controller_update`。
+
+
+
 # 细节实现
 
 `commander_enabled`描述了当前这个`commander`模块是否启用。基本就是`init`之后启用，`close`之后停用。
