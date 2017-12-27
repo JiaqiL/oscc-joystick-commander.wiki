@@ -1,6 +1,6 @@
 ## joystick.c
 
-它是对`SDL2`的封装，主要是通过SDL2，来获取JoyStick的当下信息。
+它是对`SDL2`的封装，主要是通过`SDL2`，来获取`JoyStick`的当下信息。
 
 主要的功能有：
 
