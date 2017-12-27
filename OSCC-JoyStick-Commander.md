@@ -42,6 +42,8 @@
 
 `obd_callback`函数，将收到来自OSCC的反馈，它可以告知我们具体的车辆信息，比如当前的车轮角度，以及速度。
 
+调用它的是`oscc_update_status`，它反复地读`CAN`的信息，以获取车辆信息。
+
 # 细节实现1
 
 `commander_enabled`描述了当前这个`commander`模块是否启用。基本就是`init`之后启用，`close`之后停用。
