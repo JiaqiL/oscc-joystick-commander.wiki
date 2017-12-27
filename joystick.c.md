@@ -15,7 +15,7 @@
 `JoyStick`这个例子中，用到的按键和轴如下：
 
 |操作|对应的手柄按键或轴|解释|
-|---|---|------|
+|--|--|------|
 |JOYSTICK_AXIS_THROTTLE|SDL_CONTROLLER_AXIS_TRIGGERRIGHT|加速操作，对应的按键是SDL封装的TRIGGERRIGHT。|
 |JOYSTICK_AXIS_BRAKE|SDL_CONTROLLER_AXIS_TRIGGERLEFT|刹车操作，对应的按键是SDL封装的TRIGGERLEFT。|
 |JOYSTICK_AXIS_STEER|SDL_CONTROLLER_AXIS_LEFTX|转向操作，对应的轴是SDL封装的AXIS_LEFT的X部分。即，转向只有左右转，对应了左摇杆在X轴方向上的位移。|
