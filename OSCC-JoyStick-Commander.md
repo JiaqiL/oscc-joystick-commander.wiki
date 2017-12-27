@@ -69,9 +69,7 @@
     return_code = oscc_publish_steering_torque( average * STEERING_RANGE_PERCENTAGE );
 ```
 
-
-
-它首先拿到当前的手柄位置信息：`get_normalized_position`。和之前的位移数据取一个平均值：`calc_exponential_average`，就把它发送到`OSCC`中进行实际的操控：`oscc_publish_steering_torque`。也就是说，它这里直接把位移和力矩做了简单的映射，就发送到了`OSCC`。
+也就是说，它这里直接把位移和力矩做了简单的映射，就发送到了`OSCC`。
 
 
 
