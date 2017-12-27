@@ -12,6 +12,9 @@
 |joystick_get_axis(unsigned long axis_index, int * const position)|通过轴的索引，拿到当前这个轴的位移信息。|
 |joystick_get_button(unsigned long button_index, unsigned int * const button_state)|通过按键的索引，拿到该按键的状态，即是否按下(pressed)|
 
+
+## commander.c
+
 `JoyStick`这个例子中，用到的按键和轴如下：
 
 |操作|对应的手柄按键或轴|解释|
