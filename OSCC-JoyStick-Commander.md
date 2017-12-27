@@ -38,7 +38,7 @@
 
 接着，执行`command_brakes`、`command_throttle`、`command_steering`三个函数，来实现车辆控制。如果`control_enabled == false`，那么三个函数将不执行任何代码。
 
-# 细节实现
+# 细节实现1
 
 `commander_enabled`描述了当前这个`commander`模块是否启用。基本就是`init`之后启用，`close`之后停用。
 
@@ -51,7 +51,9 @@
 |`commander_disable_controls`||
 |`commander_enable_controls`||
 
+# 细节实现2
 
+具体到`command_steering`函数，它首先拿到当前的手柄位置信息：`get_normalized_position`。和之前的位移数据取一个平均值：`calc_exponential_average`，就把它发送到`OSCC`中进行实际的操控：`oscc_publish_steering_torque`。也就是说，它这里直接把位移和力矩做了简单的映射，就发送到了`OSCC`。
 
 
 
