@@ -38,6 +38,10 @@
 
 接着，执行`command_brakes`、`command_throttle`、`command_steering`三个函数，来实现车辆控制。如果`control_enabled == false`，那么三个函数将不执行任何代码。
 
+# 反馈逻辑
+
+`obd_callback`函数，将收到来自OSCC的反馈，它可以告知我们具体的车辆信息，比如当前的车轮角度，以及速度。
+
 # 细节实现1
 
 `commander_enabled`描述了当前这个`commander`模块是否启用。基本就是`init`之后启用，`close`之后停用。
