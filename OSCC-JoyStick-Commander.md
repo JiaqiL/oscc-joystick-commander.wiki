@@ -34,9 +34,9 @@
 
 首先更新设备：`joystick_update`。
 
-接着
+接着检查`START`、`BACK`按键是否有被按下。
 
-
+接着，执行`command_brakes`、`command_throttle`、`command_steering`三个函数，来实现车辆控制。如果`control_enabled == false`，那么三个函数将不执行任何代码。
 
 # 细节实现
 
