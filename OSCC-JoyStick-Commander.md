@@ -55,18 +55,18 @@
 
 具体到`command_steering`函数：
 ```
-        // 拿到当前的手柄位置信息
-        return_code = get_normalized_position( JOYSTICK_AXIS_STEER, &normalized_position );
+    // 拿到当前的手柄位置信息
+    return_code = get_normalized_position( JOYSTICK_AXIS_STEER, &normalized_position );
 
-        // 和之前的位移数据做加权平均
-        average = calc_exponential_average(
-                  average,
-                  normalized_position,
-                  STEERING_FILTER_FACTOR);
+    // 和之前的位移数据做加权平均
+    average = calc_exponential_average(
+              average,
+              normalized_position,
+              STEERING_FILTER_FACTOR);
 
-        // 发送到`OSCC`中进行实际的操控
-        // use only 20% of allowable range for controllability
-        return_code = oscc_publish_steering_torque( average * STEERING_RANGE_PERCENTAGE );
+    // 发送到`OSCC`中进行实际的操控
+    // use only 20% of allowable range for controllability
+    return_code = oscc_publish_steering_torque( average * STEERING_RANGE_PERCENTAGE );
 ```
 
 
