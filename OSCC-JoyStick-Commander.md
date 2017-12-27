@@ -6,11 +6,11 @@
 
 |函数名|功能|
 |---|---|
-|joystick_open||
-|joystick_close||
-|joystick_update||
-|joystick_get_axis(unsigned long axis_index, int * const position)|通过轴的索引，拿到当前这个轴的位移信息。|
-|joystick_get_button(unsigned long button_index, unsigned int * const button_state)|通过按键的索引，拿到该按键的状态，即是否按下(pressed)|
+|`joystick_open`||
+|`joystick_close`||
+|`joystick_update`||
+|`joystick_get_axis(unsigned long axis_index, int * const position)`|通过轴的索引，拿到当前这个轴的位移信息。|
+|`joystick_get_button(unsigned long button_index, unsigned int * const button_state)`|通过按键的索引，拿到该按键的状态，即是否按下(pressed)|
 
 
 # commander.c
@@ -28,8 +28,11 @@
 
 # 逻辑主干
 
+# 细节实现
 
+`commander_enabled`描述了当前这个`commander`模块是否启用。基本就是`init`之后启用，`close`之后停用。
 
+`control_enabled`描述了是否开始进行控制。`commander`模块可以`disable control`，通过调用`commander_disable_controls`；也可以`enable control`，通过调用`commander_enable_controls`。
 
 
 
