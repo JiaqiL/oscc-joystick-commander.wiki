@@ -24,11 +24,17 @@
 |`JOYSTICK_AXIS_THROTTLE`|`SDL_CONTROLLER_AXIS_TRIGGERRIGHT`|加速操作，对应的按键是`SDL`封装的`TRIGGERRIGHT`。|
 |`JOYSTICK_AXIS_BRAKE`|`SDL_CONTROLLER_AXIS_TRIGGERLEFT`|刹车操作，对应的按键是`SDL`封装的`TRIGGERLEFT`。|
 |`JOYSTICK_AXIS_STEER`|`SDL_CONTROLLER_AXIS_LEFTX`|转向操作，对应的摇杆是`SDL`封装的`LEFT`的`X`部分。即，转向只有左右转，对应了左摇杆在`X`轴方向上的位移。|
+|`JOYSTICK_BUTTON_ENABLE_CONTROLS`|`SDL_CONTROLLER_BUTTON_START`|START按键，按了之后就开启了控制模式，即`control_enabled == true`。|
+|`JOYSTICK_BUTTON_DISABLE_CONTROLS`|`SDL_CONTROLLER_BUTTON_BACK`|BACK按键，按了之后就关闭了控制模式，即`control_enabled == false`。|
 
 
 # 逻辑主干
 
-在main的主循环里，不断地调用函数`check_for_controller_update`。
+在`main`的主循环里，不断地调用函数`check_for_controller_update`。在该函数里：
+
+首先更新设备：`joystick_update`。
+
+接着
 
 
 
