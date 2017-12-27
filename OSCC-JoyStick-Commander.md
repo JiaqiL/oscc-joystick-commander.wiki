@@ -5,7 +5,7 @@
 主要的功能有：
 
 |函数名|功能|
-|---|---|
+|---|--------|
 |`joystick_open`||
 |`joystick_close`||
 |`joystick_update`||
@@ -20,7 +20,7 @@
 本例用到的按键和摇杆如下：
 
 |操作|对应的手柄按键和摇杆|解释|
-|--|--|------|
+|--|--|----------|
 |`JOYSTICK_AXIS_THROTTLE`|`SDL_CONTROLLER_AXIS_TRIGGERRIGHT`|加速操作，对应的按键是`SDL`封装的`TRIGGERRIGHT`。|
 |`JOYSTICK_AXIS_BRAKE`|`SDL_CONTROLLER_AXIS_TRIGGERLEFT`|刹车操作，对应的按键是`SDL`封装的`TRIGGERLEFT`。|
 |`JOYSTICK_AXIS_STEER`|`SDL_CONTROLLER_AXIS_LEFTX`|转向操作，对应的摇杆是`SDL`封装的`LEFT`的`X`部分。即，转向只有左右转，对应了左摇杆在`X`轴方向上的位移。|
